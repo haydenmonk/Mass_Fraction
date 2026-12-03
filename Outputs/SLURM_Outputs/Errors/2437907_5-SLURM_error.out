@@ -1,0 +1,3 @@
+/scratch/user/u.hm357857/.conda/envs/comets/lib/python3.11/site-packages/rebound/simulation.py:254: RuntimeWarning: Simulationarchive appears to be corrupted. REBOUND will attempt to fix it before appending more snapshots.
+
+  warnings.warn(msg[1:], RuntimeWarning)
