@@ -3,3 +3,5 @@
 /scratch/user/u.hm357857/.conda/envs/comets/lib/python3.11/site-packages/rebound/simulation.py:254: RuntimeWarning: Simulationarchive appears to be corrupted. REBOUND will attempt to fix it before appending more snapshots.
 
   warnings.warn(msg[1:], RuntimeWarning)
+[2026-12-03T10:45:21.036] error: *** JOB 2437923 ON ac100 CANCELLED AT 2026-12-03T10:45:21 DUE TO TIME LIMIT ***
+[2026-12-03T10:45:21.032] error: *** STEP 2437923.0 ON ac100 CANCELLED AT 2026-12-03T10:45:21 DUE TO TIME LIMIT ***

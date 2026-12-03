@@ -745,3 +745,6 @@ t=18529264 fraction=0.11500 peak=1.687e-08 t_peak=3138875.337610182 below=0/3 ac
 t=18539264 fraction=0.11500 peak=1.686e-08 t_peak=3138875.337610182 below=0/3 active=705 stop=False
 t=18549263 fraction=0.11500 peak=1.685e-08 t_peak=3138875.337610182 below=0/3 active=705 stop=False
 t=18559263 fraction=0.11500 peak=1.684e-08 t_peak=3138875.337610182 below=0/3 active=705 stop=False
+t=18569263 fraction=0.11500 peak=1.683e-08 t_peak=3138875.337610182 below=0/3 active=705 stop=False
+t=18579262 fraction=0.11500 peak=1.682e-08 t_peak=3138875.337610182 below=0/3 active=705 stop=False
+t=18589262 fraction=0.11500 peak=1.681e-08 t_peak=3138875.337610182 below=0/3 active=705 stop=False
