@@ -1,0 +1,28 @@
+Traceback (most recent call last):
+  File "/scratch/group/p.phy260085.000/Mass_Fraction/Inputs/N_Body_Scripts/aces_local_disc_stopping_criterion_2.py", line 527, in <module>
+Traceback (most recent call last):
+  File "/scratch/group/p.phy260085.000/Mass_Fraction/Inputs/N_Body_Scripts/aces_local_disc_stopping_criterion_2.py", line 527, in <module>
+    state = create_sim(
+            ^^^^^^^^^^^
+  File "/scratch/group/p.phy260085.000/Mass_Fraction/Inputs/N_Body_Scripts/aces_local_disc_stopping_criterion_2.py", line 148, in create_sim
+    state = create_sim(
+            ^^^^^^^^^^^
+  File "/scratch/group/p.phy260085.000/Mass_Fraction/Inputs/N_Body_Scripts/aces_local_disc_stopping_criterion_2.py", line 148, in create_sim
+    sim.save_to_file(
+  File "/scratch/user/u.hm357857/.conda/envs/comets/lib/python3.11/site-packages/rebound/simulation.py", line 1286, in save_to_file
+    sim.save_to_file(
+  File "/scratch/user/u.hm357857/.conda/envs/comets/lib/python3.11/site-packages/rebound/simulation.py", line 1286, in save_to_file
+    os.remove(filename)
+FileNotFoundError: [Errno 2] No such file or directory: '/scratch/group/p.phy260085.000/Mass_Fraction/Outputs/Sim_Archives/2459916_mass_7.94328235e-05/particle_10.bin'
+    os.remove(filename)
+FileNotFoundError: [Errno 2] No such file or directory: '/scratch/group/p.phy260085.000/Mass_Fraction/Outputs/Sim_Archives/2459916_mass_7.94328235e-05/particle_15.bin'
+Traceback (most recent call last):
+  File "/scratch/group/p.phy260085.000/Mass_Fraction/Inputs/N_Body_Scripts/aces_local_disc_stopping_criterion_2.py", line 527, in <module>
+    state = create_sim(
+            ^^^^^^^^^^^
+  File "/scratch/group/p.phy260085.000/Mass_Fraction/Inputs/N_Body_Scripts/aces_local_disc_stopping_criterion_2.py", line 148, in create_sim
+    sim.save_to_file(
+  File "/scratch/user/u.hm357857/.conda/envs/comets/lib/python3.11/site-packages/rebound/simulation.py", line 1286, in save_to_file
+    os.remove(filename)
+FileNotFoundError: [Errno 2] No such file or directory: '/scratch/group/p.phy260085.000/Mass_Fraction/Outputs/Sim_Archives/2459916_mass_7.94328235e-05/particle_22.bin'
+[2026-12-06T13:53:48.022] error: *** JOB 2459940 ON ac003 CANCELLED AT 2026-12-06T13:53:48 DUE TO TIME LIMIT ***

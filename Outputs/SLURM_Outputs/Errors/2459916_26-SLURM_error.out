@@ -1,0 +1,50 @@
+Traceback (most recent call last):
+  File "/scratch/group/p.phy260085.000/Mass_Fraction/Inputs/N_Body_Scripts/aces_local_disc_stopping_criterion_2.py", line 527, in <module>
+    state = create_sim(
+            ^^^^^^^^^^^
+  File "/scratch/group/p.phy260085.000/Mass_Fraction/Inputs/N_Body_Scripts/aces_local_disc_stopping_criterion_2.py", line 148, in create_sim
+    sim.save_to_file(
+  File "/scratch/user/u.hm357857/.conda/envs/comets/lib/python3.11/site-packages/rebound/simulation.py", line 1286, in save_to_file
+    os.remove(filename)
+FileNotFoundError: [Errno 2] No such file or directory: '/scratch/group/p.phy260085.000/Mass_Fraction/Outputs/Sim_Archives/2459916_mass_2.51188643e-03/particle_34.bin'
+Traceback (most recent call last):
+  File "/scratch/group/p.phy260085.000/Mass_Fraction/Inputs/N_Body_Scripts/aces_local_disc_stopping_criterion_2.py", line 527, in <module>
+    state = create_sim(
+            ^^^^^^^^^^^
+  File "/scratch/group/p.phy260085.000/Mass_Fraction/Inputs/N_Body_Scripts/aces_local_disc_stopping_criterion_2.py", line 148, in create_sim
+    sim.save_to_file(
+  File "/scratch/user/u.hm357857/.conda/envs/comets/lib/python3.11/site-packages/rebound/simulation.py", line 1286, in save_to_file
+    os.remove(filename)
+FileNotFoundError: [Errno 2] No such file or directory: '/scratch/group/p.phy260085.000/Mass_Fraction/Outputs/Sim_Archives/2459916_mass_2.51188643e-03/particle_40.bin'
+Traceback (most recent call last):
+  File "/scratch/group/p.phy260085.000/Mass_Fraction/Inputs/N_Body_Scripts/aces_local_disc_stopping_criterion_2.py", line 663, in <module>
+Traceback (most recent call last):
+  File "/scratch/group/p.phy260085.000/Mass_Fraction/Inputs/N_Body_Scripts/aces_local_disc_stopping_criterion_2.py", line 663, in <module>
+    total_ejected = comm.reduce(
+                    ^^^^^^^^^^^^
+  File "src/mpi4py/MPI.src/Comm.pyx", line 2157, in mpi4py.MPI.Comm.reduce
+    total_ejected = comm.reduce(
+                    ^^^^^^^^^^^^
+  File "src/mpi4py/MPI.src/Comm.pyx", line 2157, in mpi4py.MPI.Comm.reduce
+  File "src/mpi4py/MPI.src/msgpickle.pxi", line 1378, in mpi4py.MPI.PyMPI_reduce
+  File "src/mpi4py/MPI.src/msgpickle.pxi", line 1378, in mpi4py.MPI.PyMPI_reduce
+  File "src/mpi4py/MPI.src/msgpickle.pxi", line 1309, in mpi4py.MPI.PyMPI_reduce_intra
+  File "src/mpi4py/MPI.src/msgpickle.pxi", line 1263, in mpi4py.MPI.PyMPI_Commctx_INTRA
+  File "src/mpi4py/MPI.src/msgpickle.pxi", line 1264, in mpi4py.MPI.PyMPI_Commctx_INTRA
+mpi4py.MPI.Exception*** stack smashing detected ***: <unknown> terminated
+  File "src/mpi4py/MPI.src/msgpickle.pxi", line 1309, in mpi4py.MPI.PyMPI_reduce_intra
+  File "src/mpi4py/MPI.src/msgpickle.pxi", line 1263, in mpi4py.MPI.PyMPI_Commctx_INTRA
+  File "src/mpi4py/MPI.src/msgpickle.pxi", line 1264, in mpi4py.MPI.PyMPI_Commctx_INTRA
+mpi4py.MPI.Exception*** stack smashing detected ***: <unknown> terminated
+[proxy:0@ac003] HYD_pmcd_pmip_control_cmd_cb (proxy/pmip_cb.c:487): assert (!closed) failed
+[proxy:0@ac003] HYDT_dmxu_poll_wait_for_event (lib/tools/demux/demux_poll.c:76): callback returned error status
+[proxy:0@ac003] main (proxy/pmip.c:122): demux engine error waiting for event
+[proxy:1@ac004] HYD_pmcd_pmip_control_cmd_cb (proxy/pmip_cb.c:487): assert (!closed) failed
+[proxy:1@ac004] HYDT_dmxu_poll_wait_for_event (lib/tools/demux/demux_poll.c:76): callback returned error status
+[proxy:1@ac004] main (proxy/pmip.c:122): demux engine error waiting for event
+srun: error: ac003: task 0: Exited with exit code 7
+srun: error: ac004: task 1: Exited with exit code 7
+[mpiexec@ac003] HYDT_bscu_wait_for_completion (lib/tools/bootstrap/utils/bscu_wait.c:109): one of the processes terminated badly; aborting
+[mpiexec@ac003] HYDT_bsci_wait_for_completion (lib/tools/bootstrap/src/bsci_wait.c:21): launcher returned error waiting for completion
+[mpiexec@ac003] HYD_pmci_wait_for_completion (mpiexec/pmiserv_pmci.c:196): launcher returned error waiting for completion
+[mpiexec@ac003] main (mpiexec/mpiexec.c:260): process manager error waiting for completion

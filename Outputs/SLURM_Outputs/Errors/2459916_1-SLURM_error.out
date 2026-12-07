@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "/scratch/group/p.phy260085.000/Mass_Fraction/Inputs/N_Body_Scripts/aces_local_disc_stopping_criterion_2.py", line 527, in <module>
+    state = create_sim(
+            ^^^^^^^^^^^
+  File "/scratch/group/p.phy260085.000/Mass_Fraction/Inputs/N_Body_Scripts/aces_local_disc_stopping_criterion_2.py", line 148, in create_sim
+    sim.save_to_file(
+  File "/scratch/user/u.hm357857/.conda/envs/comets/lib/python3.11/site-packages/rebound/simulation.py", line 1286, in save_to_file
+    os.remove(filename)
+FileNotFoundError: [Errno 2] No such file or directory: '/scratch/group/p.phy260085.000/Mass_Fraction/Outputs/Sim_Archives/2459916_mass_5.01187234e-03/particle_27.bin'
+Traceback (most recent call last):
+  File "/scratch/group/p.phy260085.000/Mass_Fraction/Inputs/N_Body_Scripts/aces_local_disc_stopping_criterion_2.py", line 527, in <module>
+    state = create_sim(
+            ^^^^^^^^^^^
+  File "/scratch/group/p.phy260085.000/Mass_Fraction/Inputs/N_Body_Scripts/aces_local_disc_stopping_criterion_2.py", line 148, in create_sim
+    sim.save_to_file(
+  File "/scratch/user/u.hm357857/.conda/envs/comets/lib/python3.11/site-packages/rebound/simulation.py", line 1286, in save_to_file
+    os.remove(filename)
+FileNotFoundError: [Errno 2] No such file or directory: '/scratch/group/p.phy260085.000/Mass_Fraction/Outputs/Sim_Archives/2459916_mass_5.01187234e-03/particle_54.bin'
+[2026-12-06T13:53:48.033] error: *** JOB 2459918 ON ac104 CANCELLED AT 2026-12-06T13:53:48 DUE TO TIME LIMIT ***
+[2026-12-06T13:53:48.034] error: *** STEP 2459918.0 ON ac104 CANCELLED AT 2026-12-06T13:53:48 DUE TO TIME LIMIT ***
