@@ -1,2 +1,4 @@
 /scratch/user/u.hm357857/.conda/envs/comets/lib/python3.11/site-packages/rebound/simulation.py:254: RuntimeWarning: At least 10 predictor corrector loops in IAS15 did not converge. This is typically an indication of the timestep being too large.
   warnings.warn(msg[1:], RuntimeWarning)
+[2026-12-12T11:56:26.017] error: *** JOB 2508937 ON ac001 CANCELLED AT 2026-12-12T11:56:26 DUE TO TIME LIMIT ***
+[2026-12-12T11:56:26.094] error: *** STEP 2508937.0 ON ac001 CANCELLED AT 2026-12-12T11:56:26 DUE TO TIME LIMIT ***
